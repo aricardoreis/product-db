@@ -66,7 +66,7 @@ describe('AuthService', () => {
       },
     });
 
-    await expect(service.signIn('test', 'test')).rejects.toThrowError(
+    await expect(service.signIn('test', 'test')).rejects.toThrow(
       UnauthorizedException,
     );
   });
